@@ -84,7 +84,7 @@
         }
         
         .sidebar-brand::before {
-            content: 'amazon';
+            content: 'Amazon Agency';
             background: var(--primary);
             color: white;
             padding: 4px 8px;
@@ -564,15 +564,27 @@
                 position: relative; 
                 width: 100%; 
                 height: auto; 
-                padding: 20px; 
+                padding: 16px; 
                 border-right: none;
                 border-bottom: 1px solid var(--border-soft);
             }
-            .main-content { margin-left: 0; padding: 20px; }
-            .page { padding: 32px; }
+            .main-content { margin-left: 0; padding: 12px; max-width: 100%; }
+            .page { padding: 20px; overflow-x: hidden; word-wrap: break-word; }
             .screenshot-grid { grid-template-columns: 1fr; gap: 16px; }
             .compare-grid { grid-template-columns: 1fr; }
             .dark-toggle { bottom: 16px; right: 16px; width: 40px; height: 40px; font-size: 16px; }
+            h1 { font-size: 28px; }
+            h2 { font-size: 20px; flex-wrap: wrap; }
+            table { display: block; overflow-x: auto; white-space: nowrap; }
+            .box { padding: 16px; margin: 16px 0; }
+            .step { flex-direction: column; gap: 10px; padding: 12px; }
+            .audio-section { padding: 24px 16px; margin: 32px 0; }
+            .audio-player-wrap { padding: 12px; }
+            .contact-box { padding: 24px 16px; }
+            .timeline { padding-left: 24px; }
+            .tl-item { padding: 12px 14px; }
+            .links-box { padding: 16px; }
+            code { word-break: break-all; }
         }
     </style>
 </head>
@@ -613,9 +625,21 @@
     <p class="subtitle">Интерактивное руководство — 18 разделов + аудио версия, от первого дня до уверенной работы</p>
 </div>
 
+<!-- ==================== AUDIO VERSION (TOP) ==================== -->
+<div class="audio-section" id="section-audio">
+    <h3>🎧 Аудио версия инструкции</h3>
+    <p>Предпочитаете слушать? Вот полная аудио версия всего руководства. Выберите голос:</p>
+    <div class="audio-player-wrap">
+        <label>🧑 Голос Дмитрия (мужской, ~18 мин)</label>
+        <audio controls preload="none" src="audio_dmitry.mp3"></audio>
+        <label>👩 Голос Светланы (женский, ~18 мин)</label>
+        <audio controls preload="none" src="audio_svetlana.mp3"></audio>
+    </div>
+</div>
+
 <!-- ==================== 1. О КОМПАНИИ ==================== -->
 <h2 id="section-1"><span class="num">1</span>О компании и позиции</h2>
-<p>Мы — Amazon-агентство, помогаем различным брендам решать бизнес- и дизайн-задачи на зарубежных рынках. Мы создаём дизайны для all-over print sublimation мужских футболок. Каждый дизайн проходит путь от генерации в Midjourney через редактирование до наложения на 3D-модель в CLO 3D.</p>
+<p>Мы — Amazon Agency, помогаем различным брендам решать бизнес- и дизайн-задачи на зарубежных рынках. Мы создаём дизайны для all-over print sublimation мужских футболок. Каждый дизайн проходит путь от генерации в Midjourney через редактирование до наложения на 3D-модель в CLO 3D.</p>
 
 <p><strong>Это ассистентская позиция</strong> на стыке творчества и порядка:</p>
 <ul>
@@ -954,18 +978,6 @@
     <li><strong>Бонусы:</strong> от 5% до 50% от ставки за точное соблюдение ТЗ и красивые результаты.</li>
     <li><strong>Рост ставки:</strong> через 3-6 месяцев успешной работы повышение базовой ставки.</li>
 </ul>
-
-<!-- ==================== AUDIO VERSION ==================== -->
-<div class="audio-section" id="section-audio">
-    <h3>🎧 Аудио версия инструкции</h3>
-    <p>Предпочитаете слушать? Вот полная аудио версия всего руководства. Выберите голос:</p>
-    <div class="audio-player-wrap">
-        <label>🧑 Голос Дмитрия (мужской, ~18 мин)</label>
-        <audio controls preload="none" src="audio_dmitry.mp3"></audio>
-        <label>👩 Голос Светланы (женский, ~18 мин)</label>
-        <audio controls preload="none" src="audio_svetlana.mp3"></audio>
-    </div>
-</div>
 
 <!-- ==================== 12. ДЕНЬ ИЗ ЖИЗНИ ==================== -->
 <h2 id="section-12"><span class="num">🌅</span>День из жизни ассистента</h2>
